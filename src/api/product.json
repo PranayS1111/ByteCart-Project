@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "category": "Electronics",
+    "brand": "Dell",
+    "price": 55000,
+    "stock": 10,
+    "description": "High-performance laptop for work and gaming.",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 2,
+    "name": "Smartphone",
+    "category": "Electronics",
+    "brand": "Samsung",
+    "price": 25000,
+    "stock": 15,
+    "description": "Latest smartphone with advanced features.",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 3,
+    "name": "Wireless Headphones",
+    "category": "Accessories",
+    "brand": "Sony",
+    "price": 3500,
+    "stock": 20,
+    "description": "High-quality wireless headphones with noise cancellation.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 4,
+    "name": "Smart Watch",
+    "category": "Wearables",
+    "brand": "Apple",
+    "price": 12000,
+    "stock": 8,
+    "description": "Smart watch with fitness tracking and notifications.",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 5,
+    "name": "Bluetooth Speakers",
+    "category": "Audio",
+    "brand": "JBL",
+    "price": 4500,
+    "stock": 12,
+    "description": "Portable Bluetooth speaker with powerful sound.",
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 6,
+    "name": "Television",
+    "category": "Electronics",
+    "brand": "LG",
+    "price": 40000,
+    "stock": 5,
+    "description": "4K Ultra HD Smart LED Television.",
+    "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 7,
+    "name": "Gaming Mouse",
+    "category": "Accessories",
+    "brand": "Logitech",
+    "price": 1500,
+    "stock": 25,
+    "description": "Ergonomic gaming mouse with high precision.",
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 8,
+    "name": "Mechanical Keyboard",
+    "category": "Accessories",
+    "brand": "Corsair",
+    "price": 5000,
+    "stock": 18,
+    "description": "Mechanical keyboard with responsive keys and RGB lighting.",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 9,
+    "name": "Tablet",
+    "category": "Electronics",
+    "brand": "Apple",
+    "price": 30000,
+    "stock": 7,
+    "description": "Lightweight tablet for entertainment and productivity.",
+    "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 10,
+    "name": "Digital Camera",
+    "category": "Photography",
+    "brand": "Canon",
+    "price": 45000,
+    "stock": 6,
+    "description": "Digital camera for capturing high-quality photos.",
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 11,
+    "name": "Power Bank",
+    "category": "Accessories",
+    "brand": "Anker",
+    "price": 2000,
+    "stock": 30,
+    "description": "Portable power bank for charging devices on the go.",
+    "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 12,
+    "name": "Wireless Earbuds",
+    "category": "Audio",
+    "brand": "Boat",
+    "price": 1800,
+    "stock": 22,
+    "description": "Compact wireless earbuds with clear sound quality.",
+    "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 13,
+    "name": "Gaming Console",
+    "category": "Gaming",
+    "brand": "Sony",
+    "price": 45000,
+    "stock": 4,
+    "description": "Gaming console for an immersive gaming experience.",
+    "image": "https://images.unsplash.com/photo-1486401899868-0e435ed85128?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 14,
+    "name": "Printer",
+    "category": "Electronics",
+    "brand": "HP",
+    "price": 8500,
+    "stock": 9,
+    "description": "All-in-one printer for home and office use.",
+    "image": "https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 15,
+    "name": "External SSD",
+    "category": "Storage",
+    "brand": "Samsung",
+    "price": 6500,
+    "stock": 14,
+    "description": "Portable high-speed external solid-state drive.",
+    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=600&h=400&fit=crop"
+  }
+]
