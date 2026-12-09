@@ -1,4 +1,7 @@
 import { getCartProductFromLS } from "./getCartProductFromLS"
+import { updateCartValue } from "./updateCartValue"
+
+getCartProductFromLS();
 
 export const addToCart = (event, id, stock) => {
 
@@ -15,12 +18,39 @@ export const addToCart = (event, id, stock) => {
 
     quantity = Number(quantity)
     price = price.replace("₹", "");
-    price = price * quantity;
+
+    let existingProd = arrLocalStorageProduct.find((currProd) => currProd.id === id);
+    if (existingProd && quantity > 1) {
+        quantity = Number(existingProd.quantity) + Number(quantity);
+        price = Number(price * quantity);
+
+        let updatedCart = {id, quantity, price}
+        updatedCart = arrLocalStorageProduct.map((currProd) => {
+            return (currProd.id === id) ? updatedCart : currProd; 
+        })
+        console.log(updatedCart);
+        
+
+        localStorage.setItem('cartProductLS', JSON.stringify(updatedCart))
+
+    }
+    
+    if (existingProd) {
+        return false;
+    }
+
+
+
+    price = Number(price * quantity);
 
 
     let updatedCart = {id, quantity, price}
     arrLocalStorageProduct.push(updatedCart)
     localStorage.setItem('cartProductLS', JSON.stringify(arrLocalStorageProduct))
+
+
+    // update cart value
+    updateCartValue(arrLocalStorageProduct)
 
 
 
