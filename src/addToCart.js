@@ -1,4 +1,5 @@
 import { getCartProductFromLS } from "./getCartProductFromLS"
+import { showToast } from "./showToast";
 import { updateCartValue } from "./updateCartValue"
 
 getCartProductFromLS();
@@ -33,6 +34,9 @@ export const addToCart = (event, id, stock) => {
 
         localStorage.setItem('cartProductLS', JSON.stringify(updatedCart))
 
+        // show toast 
+          showToast("add", id)
+
     }
     
     if (existingProd) {
@@ -53,5 +57,7 @@ export const addToCart = (event, id, stock) => {
     updateCartValue(arrLocalStorageProduct)
 
 
+
+      showToast("delete", id)
 
 }

@@ -3,6 +3,7 @@ import { fetchQuantityFromCartLS } from './fetchQuantityFromCartLS';
 import { getCartProductFromLS } from './getCartProductFromLS'
 import { incrementDecrement } from './incrementDecrement';
 import { removeProductFromCart } from './removeProductFromCart';
+import { updateCartProductTotal } from './updateCartProductTotal';
 
 
 let cartProducts = getCartProductFromLS()
@@ -46,6 +47,8 @@ const showCartProduct = () => {
 
 
 
+
+
         productClone.querySelector('.stockElement').addEventListener('click', (event) => {
             incrementDecrement(event, id, stock, price)
         })
@@ -65,6 +68,13 @@ showCartProduct()
 
 
 
+
+
+
+
+
+// calculating the card total
+updateCartProductTotal()
 
 
 

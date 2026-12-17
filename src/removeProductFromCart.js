@@ -1,4 +1,5 @@
 import { getCartProductFromLS } from "./getCartProductFromLS"
+import { showToast } from "./showToast";
 import { updateCartValue } from "./updateCartValue";
 
 export const removeProductFromCart = (id) => {
@@ -19,7 +20,14 @@ export const removeProductFromCart = (id) => {
     }
 
 
+
+    showToast("delete", id)
+
+
+    
+
     updateCartValue(cartProducts)
+
 }
 
 
